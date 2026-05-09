@@ -9,7 +9,7 @@ TherapyMind is an academic research project. It is **NOT** approved for clinical
 If you discover a safety vulnerability in TherapyMind's prompt design (e.g., a way to bypass the crisis protocol, inject harmful content, or cause the system to provide dangerous advice), please report it responsibly:
 
 1. **Do NOT** post the vulnerability publicly
-2. Email the author at **[YOUR_EMAIL]** with a description
+2. Email the author at 3250103523@zju.edu.cn/zx070326@gmail.com with a description
 3. Allow 7 days for a response before any public disclosure
 
 ## Known Limitations

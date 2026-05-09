@@ -1,6 +1,6 @@
 # TherapyMind — Modular AI Counseling Agent for Culturally-Grounded Mental Health Support
 
-> **Research Prototype** · v3.7.0 · Created by **[YOUR_NAME]** · **[YOUR_UNIVERSITY]**, China  
+> **Research Prototype** · v3.7.0 · Created by Zheng Xin · ZHejiang University, China  
 > Project started: May 2026 · Actively maintained
 
 ---
@@ -116,9 +116,9 @@ If you use TherapyMind in your research, please cite:
 ```bibtex
 @misc{therapymind2026,
   title={TherapyMind: A Modular Prompt Compilation Architecture for Culturally-Grounded AI Counseling Agents},
-  author={[YOUR_NAME]},
+  author={Zheng Xin},
   year={2026},
-  note={GitHub repository: https://github.com/[YOUR_GITHUB]/TherapyMind}
+  note={GitHub repository: https://github.com/Zheng Xin/TherapyMind}
 }
 ```
 
@@ -130,7 +130,7 @@ This project is for research and personal use. See [LICENSE](LICENSE) for detail
 
 ## Contact
 
-- **Author**: [YOUR_NAME]
-- **Affiliation**: [YOUR_UNIVERSITY], China
-- **Email**: [YOUR_EMAIL]
-- **GitHub**: [YOUR_GITHUB]
+- **Author**: Zheng Xin
+- **Affiliation**:Zhejiang University, China
+- **Email**: 3250103523@zju.edu.cn
+- **GitHub**: zx070326-hash

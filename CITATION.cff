@@ -5,10 +5,10 @@ title: "TherapyMind: A Modular Prompt Compilation Architecture for Culturally-Gr
 version: 3.7.0
 date-released: "2026-05-09"
 authors:
-  - family-names: "[YOUR_FAMILY_NAME]"
-    given-names: "[YOUR_GIVEN_NAME]"
-    affiliation: "[YOUR_UNIVERSITY], China"
-    email: "[YOUR_EMAIL]"
+  - family-names: "Zheng"
+    given-names: "Xin"
+    affiliation: "Zhejiang University, China"
+    email: "3250103523@zju.edu.cn"
 repository-code: "https://github.com/[YOUR_GITHUB]/TherapyMind"
 keywords:
   - mental health
