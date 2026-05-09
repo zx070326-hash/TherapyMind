@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TherapyMind in your research, please cite it as below."
+type: software
+title: "TherapyMind: A Modular Prompt Compilation Architecture for Culturally-Grounded AI Counseling Agents"
+version: 3.7.0
+date-released: "2026-05-09"
+authors:
+  - family-names: "[YOUR_FAMILY_NAME]"
+    given-names: "[YOUR_GIVEN_NAME]"
+    affiliation: "[YOUR_UNIVERSITY], China"
+    email: "[YOUR_EMAIL]"
+repository-code: "https://github.com/[YOUR_GITHUB]/TherapyMind"
+keywords:
+  - mental health
+  - AI counseling
+  - LLM agent
+  - prompt engineering
+  - Chinese cultural adaptation
+  - modular architecture
+license: MIT

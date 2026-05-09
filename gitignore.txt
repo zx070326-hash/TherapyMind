@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build cache
+.build_cache/
+
+# Runtime data (user profiles contain sensitive info)
+memory/profiles/
+
+# Draft files (temporary session data)
+*.draft
+
+# API keys
+.env
+*.key
+api_key*
+
+# Test outputs (regeneratable)
+test_sessions/outputs/
+
+# Archive (old versions, not needed in repo)
+# archive/
+
+# Large binary files
+*.docx
+*.pdf
+*.pptx

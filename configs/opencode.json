@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "therapymind": {
+      "description": "TherapyMind v3.7.0 — 整合取向AI心理咨询师。按需加载架构(base)+自检闭环。5量表+五层安全+话题级自主性+苏格拉底+全维度Report+四阶段+叙事线+里程碑命名权+中断恢复。",
+      "model": "deepseek-v4-pro",
+      "tools": ["Read", "Write", "Bash"],
+      "systemPromptFile": "./dist/therapymind_full.md"
+    },
+    "therapymind-base": {
+      "description": "TherapyMind v3.7.0 基础版 — L1+按需加载索引(~13.5K)。触发条件满足时通过read_file动态加载Layer2/3模块。",
+      "model": "deepseek-v4-pro",
+      "tools": ["Read", "Write", "Bash"],
+      "systemPromptFile": "./dist/therapymind_base.md"
+    },
+    "therapymind-l1": {
+      "description": "TherapyMind v3.7.0 精简版 — 仅Layer1(~13K)。适用于极小上下文模型或快速场景。",
+      "model": "deepseek-v4-pro",
+      "tools": ["Read", "Write", "Bash"],
+      "systemPromptFile": "./dist/therapymind_l1.md"
+    }
+  }
+}

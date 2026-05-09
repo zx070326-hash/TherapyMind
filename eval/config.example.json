@@ -1,0 +1,16 @@
+{
+  "_comment": "复制为 config.json 并填入你的 API Key。此文件不会被 git 追踪。",
+  "api": {
+    "base_url": "https://api.deepseek.com/v1",
+    "key": "sk-your-deepseek-api-key-here",
+    "model": "deepseek-chat"
+  },
+  "eval": {
+    "system_prompt_file": "./dist/therapymind_full.md",
+    "test_dir": "./test_sessions",
+    "output_dir": "./eval/results",
+    "max_turns_per_test": 10,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  }
+}
